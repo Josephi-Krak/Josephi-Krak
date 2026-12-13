@@ -6,7 +6,6 @@ IT support and Linux admin from Vilnius, Lithuania.
 - 🏠 Run a Proxmox home server: DNS ad-blocking, reverse proxy, VPN, media stack, backups
 - 🐧 Linux daily driver since May 2026; my own scripting is Bash
 - 🤖 Build bigger projects with Claude Code and verify them with tests, health checks and rollbacks
-- 📚 Learning TypeScript and Node.js
 
 **Projects**
 
